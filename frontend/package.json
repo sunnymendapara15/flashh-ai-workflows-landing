@@ -2,6 +2,7 @@
   "name": "flashh-ai-landing",
   "version": "0.1.0",
   "private": true,
+  "homepage": "https://sunnymendapara15.github.io/flashh-ai-workflows-landing",
   "dependencies": {
     "clsx": "^2.1.1",
     "lucide-react": "^0.344.0",
